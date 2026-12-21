@@ -1,6 +1,4 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 3.9.1). New releases ship via Swift Package Manager only.
 
 
 firebase_sdk_version = '~> 12.8'
@@ -10,7 +8,7 @@ firebase_analytics = 'FirebaseAnalytics'
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Firebase'
-  s.version          = package['version']
+  s.version          = '3.9.1'
   s.summary          = 'Privacy and Security focused Segment-alternative. Firebase Native SDK integration support.'
 
   s.description      = <<-DESC
